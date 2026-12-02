@@ -130,3 +130,56 @@ Suggested Research Sources:
 3.e-NAM — National Agriculture Market.
 4.ICAR — Indian Council of Agricultural Research.
 5.Research papers on machine learning, agricultural supply chains, and logistics optimization.
+
+Flowchart:
+          ┌───────────────┐
+          │     START     │
+          └───────┬───────┘
+                  │
+                  ▼
+       ┌─────────────────────┐
+       │ Import Required     │
+       │ Python Libraries    │
+       └─────────┬───────────┘
+                 │
+                 ▼
+       ┌─────────────────────┐
+       │ Create Web Server   │
+       └─────────┬───────────┘
+                 │
+                 ▼
+       ┌─────────────────────┐
+       │ Assign IP Address   │
+       │ and Port Number     │
+       └─────────┬───────────┘
+                 │
+                 ▼
+       ┌─────────────────────┐
+       │ Start the Server    │
+       └─────────┬───────────┘
+                 │
+                 ▼
+       ◇─────────────────────◇
+       │ Client Request      │
+       │ Received?           │
+       ◇─────────┬───────────◇
+             Yes │
+                 ▼
+       ┌─────────────────────┐
+       │ Process the Request │
+       └─────────┬───────────┘
+                 │
+                 ▼
+       ┌─────────────────────┐
+       │ Send Response to    │
+       │ Web Browser         │
+       └─────────┬───────────┘
+                 │
+                 ▼
+       ┌─────────────────────┐
+       │ Display Webpage     │
+       └─────────┬───────────┘
+                 │
+                 └───────↺
+                  Wait for
+               Next Request
