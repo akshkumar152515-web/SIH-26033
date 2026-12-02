@@ -131,55 +131,34 @@ Suggested Research Sources:
 4.ICAR — Indian Council of Agricultural Research.
 5.Research papers on machine learning, agricultural supply chains, and logistics optimization.
 
-Flowchart:
-          ┌───────────────┐
-          │     START     │
-          └───────┬───────┘
-                  │
-                  ▼
-       ┌─────────────────────┐
-       │ Import Required     │
-       │ Python Libraries    │
-       └─────────┬───────────┘
-                 │
-                 ▼
-       ┌─────────────────────┐
-       │ Create Web Server   │
-       └─────────┬───────────┘
-                 │
-                 ▼
-       ┌─────────────────────┐
-       │ Assign IP Address   │
-       │ and Port Number     │
-       └─────────┬───────────┘
-                 │
-                 ▼
-       ┌─────────────────────┐
-       │ Start the Server    │
-       └─────────┬───────────┘
-                 │
-                 ▼
-       ◇─────────────────────◇
-       │ Client Request      │
-       │ Received?           │
-       ◇─────────┬───────────◇
-             Yes │
-                 ▼
-       ┌─────────────────────┐
-       │ Process the Request │
-       └─────────┬───────────┘
-                 │
-                 ▼
-       ┌─────────────────────┐
-       │ Send Response to    │
-       │ Web Browser         │
-       └─────────┬───────────┘
-                 │
-                 ▼
-       ┌─────────────────────┐
-       │ Display Webpage     │
-       └─────────┬───────────┘
-                 │
-                 └───────↺
-                  Wait for
-               Next Request
+Flowchart: 
+        
+        START  
+      
+            ↓
+  
+  Import Libraries
+  
+            ↓
+  
+  Create Web Server
+  
+            ↓
+  
+  Start the Server
+  
+            ↓
+  
+  Receive Request?
+   
+            ↓
+   
+ Send Response   
+   
+            ↓
+   
+ Display Webpage 
+  
+            ↓
+          END    
+    
